@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VNTU work 2.0\\VNTU 0.3\\NET\\Lab_1\\Lab_1.TaskPlanner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89E4115C-A58D-4691-8274-EF1DC58CE88B}|Lab_1.TaskPlanner\\Lab_1.TaskPlanner.csproj|d:\\vntu work 2.0\\vntu 0.3\\net\\lab_1\\lab_1.taskplanner\\lab_1.taskplanner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89E4115C-A58D-4691-8274-EF1DC58CE88B}|Lab_1.TaskPlanner\\Lab_1.TaskPlanner.csproj|solutionrelative:lab_1.taskplanner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VNTU work 2.0\\VNTU 0.3\\NET\\Lab_1\\Lab_1.TaskPlanner\\Lab_1.TaskPlanner\\Program.cs",
+              "RelativeDocumentMoniker": "Lab_1.TaskPlanner\\Program.cs",
+              "ToolTip": "D:\\VNTU work 2.0\\VNTU 0.3\\NET\\Lab_1\\Lab_1.TaskPlanner\\Lab_1.TaskPlanner\\Program.cs",
+              "RelativeToolTip": "Lab_1.TaskPlanner\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:31:22.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
